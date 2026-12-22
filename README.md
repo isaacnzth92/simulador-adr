@@ -1,21 +1,27 @@
 # Isaac Trucker — Simulador ADR
 
-Protótipo web estático para GitHub Pages.
+Simulador web estático para publicação gratuita no GitHub Pages.
 
-## Conteúdo atual
-- ADR Base: 10 questões iniciais transcritas do PDF enviado.
-- ADR Cisternas: 10 questões iniciais transcritas do PDF enviado.
-- Prova combinada, escolha de 10/20/todas as questões disponíveis.
-- Correção somente no final, pontuação e revisão das respostas.
+## Conteúdo do banco de questões
+- **ADR Base:** 10 questões gerais.
+- **ADR Cisternas:** 166 questões transcritas da *Bateria Exames ADR - Cisternas* (IMTT, março de 2012).
+- **Prova combinada:** 176 questões no total.
+- Quantidade por prova: 10, 20, 50 ou todas as questões disponíveis.
+- Perguntas em ordem aleatória, correção somente no final, pontuação e revisão das respostas.
 
-**Importante:** esta é uma primeira versão funcional. Não representa ainda a transcrição integral dos dois PDFs. Antes de divulgar como banco completo, importar e conferir todas as questões, alternativas e gabaritos.
+**Atenção:** o PDF de Cisternas é de março de 2012. As perguntas e os gabaritos foram transcritos da fonte, mas algumas referências regulamentares ou técnicas podem ter mudado. Este simulador é material de estudo e não substitui a regulamentação ADR vigente, a formação oficial nem a confirmação da entidade formadora. O identificador 2854 não aparece no PDF recebido; por isso, foram importadas 166 questões.
+
+## Arquivos
+- `index.html` — interface e funcionamento do simulador.
+- `questions.js` — banco de questões e gabaritos.
+- `README.md` — documentação e instruções.
 
 ## Publicar gratuitamente no GitHub Pages
-1. Crie um repositório público chamado `simulador-adr`.
-2. Envie `index.html` e `questions.js` para a raiz do repositório.
-3. Abra Settings → Pages.
-4. Em Build and deployment, escolha Deploy from a branch.
-5. Selecione `main` e `/ (root)` e salve.
-6. O GitHub fornecerá o endereço público do simulador.
+1. Crie ou abra o repositório público `simulador-adr`.
+2. Envie `index.html`, `questions.js` e `README.md` para a raiz do repositório.
+3. Abra **Settings → Pages**.
+4. Em **Build and deployment**, escolha **Deploy from a branch**.
+5. Selecione a branch `main` e a pasta `/ (root)` e salve.
+6. Aguarde o GitHub publicar o endereço do simulador.
 
 Não é necessário servidor, banco de dados ou login.
